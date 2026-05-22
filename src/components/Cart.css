@@ -1,0 +1,161 @@
+.cart-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.empty-msg {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 2rem;
+}
+
+/* Items list */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Card style */
+.cart-card {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  padding: 0.8rem;
+}
+
+.cart-img {
+  width: 100px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-right: 1rem;
+}
+
+.cart-details {
+  flex: 1;
+}
+
+.cart-details h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.cart-details .desc {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0.4rem 0;
+  line-height: 1.4;
+}
+
+.cart-details .price {
+  font-weight: bold;
+  color: #27ae60;
+  margin-top: 0.3rem;
+}
+
+.cart-details .veg-status {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Inline summary inside cart */
+.cart-summary-inline {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-summary-inline .total {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Buttons neatly grouped */
+.summary-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 0.95rem;
+}
+
+/* Remove button */
+.btn.danger {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.btn.danger:hover {
+  background: #c0392b;
+}
+
+/* Clear cart button */
+.btn.clear {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn.clear:hover {
+  background: #2980b9;
+}
+
+/* Checkout button (Swiggy style orange) */
+.btn.checkout {
+  background: #fc8019; /* Swiggy orange */
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn.checkout:hover {
+  background: #e56f0f;
+}
+
+/* Summary actions grouped neatly */
+.summary-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+/* Swiggy-style Place Order button */
+.btn.checkout {
+  background: #fc8019; /* Swiggy orange */
+  color: #fff;
+  font-weight: 600;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn.checkout:hover {
+  background: #e56f0f;
+}
